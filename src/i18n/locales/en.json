@@ -1,0 +1,227 @@
+{
+  "lang": { "label": "Language" },
+  "nav": { "home": "Home", "services": "Services", "projects": "Projects", "work": "Our Work", "videos": "Videos", "blog": "Blog", "quote": "Get Quote", "admin": "Admin login" },
+  "aria": { "menu": "Menu", "prev": "Previous", "next": "Next", "goTo": "Go to slide {{n}}", "home": "Yashika Electrical Work home" },
+  "btn": {
+    "getQuote": "Get a free quote",
+    "requestQuote": "Request a quote",
+    "viewAll": "View all projects",
+    "readMore": "Read more",
+    "showLess": "Show less",
+    "backHome": "Back to home"
+  },
+  "hero": {
+    "1": { "kicker": "Industrial Contractor", "title": "Powering Industries Across Maharashtra", "text": "Electrical, cable laying, panel installation and utility projects delivered on time." },
+    "2": { "kicker": "Panel & Cable Experts", "title": "Safe, Neat and Tested Installations", "text": "Our trained crew follows safety norms on every site, big or small." },
+    "3": { "kicker": "STP & Pipelines", "title": "One Team for Electrical and Utility Works", "text": "Pipeline fabrication, air lines and STP installation under one contract." }
+  },
+  "stats": { "years": "Years of experience", "projects": "Projects completed", "workers": "Skilled workers", "clients": "Industrial clients" },
+  "ad": {
+    "headline": "Looking for a reliable Industrial Contractor?",
+    "services": "We undertake Electrical, Cable Laying, Panel Installation, Pipeline Fabrication, Air Pipeline & STP Installation Projects.",
+    "area": "Serving Industries & Factories Across Maharashtra",
+    "contact": "Contact us today for your next industrial project!",
+    "points": { "skilled": "Skilled Manpower", "quality": "Quality Work", "timely": "Timely Completion", "rates": "Competitive Rates" }
+  },
+  "sections": {
+    "services": "Our Services",
+    "servicesSub": "Everything your plant needs under one contractor.",
+    "recent": "Recent Projects",
+    "recentSub": "A few of the sites we have delivered.",
+    "clients": "What Clients Say",
+    "feedback": "Client Feedback",
+    "watch": "Watch Our Work",
+    "blog": "From Our Blog",
+    "ready": "Ready to start your project?"
+  },
+  "pages": {
+    "work": { "title": "Our Work", "sub": "Photos from our sites. Tap a photo to see it bigger." },
+    "services": { "title": "Our Services", "sub": "Electrical, cable, panel, pipeline, air line and STP projects for industries." },
+    "projects": { "title": "Our Projects", "sub": "Sample projects shown with placeholder photos." },
+    "videos": { "title": "Videos", "sub": "Sample video cards. Real videos can be added later." },
+    "blog": { "title": "Blog", "sub": "Tips and know-how from our site engineers." },
+    "quote": { "title": "Request a Quote", "sub": "Tell us about your project and we will call you back.", "talk": "Prefer to talk?" },
+    "notFound": { "title": "Page not found", "text": "The page you are looking for does not exist." }
+  },
+  "services": {
+    "electrical": { "title": "Industrial Electrical", "text": "Complete wiring, distribution and load management for factories, plants and warehouses." },
+    "cable": { "title": "Cable Laying", "text": "HT/LT cable laying, trenching, tray work, termination and testing as per standards." },
+    "panel": { "title": "Panel Installation", "text": "MCC, PCC, APFC and control panel erection, wiring and commissioning." },
+    "pipeline": { "title": "Pipeline Fabrication", "text": "Fabrication, welding and erection of process and utility pipelines." },
+    "air": { "title": "Air Pipeline", "text": "Compressed air pipeline layout and installation with leak-tested joints." },
+    "stp": { "title": "STP Installation", "text": "Sewage treatment plant civil-mechanical-electrical installation and start-up." },
+    "amc": { "title": "Maintenance & AMC", "text": "Preventive maintenance contracts and fast breakdown support for your plant." }
+  },
+  "projects": {
+    "1": { "name": "Auto Parts Plant, Kolhapur", "type": "Cable Laying + Panels" },
+    "2": { "name": "Sugar Mill Utility Upgrade", "type": "Pipeline Fabrication" },
+    "3": { "name": "Pharma Unit, Pune", "type": "Electrical & Air Pipeline" },
+    "4": { "name": "Food Processing STP", "type": "STP Installation" },
+    "5": { "name": "Foundry MCC Room", "type": "Panel Installation" },
+    "6": { "name": "Textile Mill Rewiring", "type": "Industrial Electrical" }
+  },
+  "testimonials": {
+    "1": { "name": "Rajesh Patil", "role": "Plant Manager, Auto Components", "text": "The team finished our cable laying ahead of schedule and the quality of work was excellent. Highly dependable." },
+    "2": { "name": "Sunita Deshmukh", "role": "Purchase Head, Food Processing", "text": "Clear quotation, honest rates and neat site work. We now call them for every shutdown job." },
+    "3": { "name": "Amit Joshi", "role": "Factory Owner, Pune", "text": "From panels to STP, one contractor handled everything. Skilled manpower and proper safety." }
+  },
+  "blogs": {
+    "readTime": "{{min}} min read",
+    "1": { "title": "5 Safety Checks Before Energising a New Panel", "text": "Before a new panel goes live, verify insulation resistance, torque on all terminations, earthing continuity, protection settings and phase sequence. Document every reading. A short checklist prevents costly breakdowns and keeps your crew safe during commissioning." },
+    "2": { "title": "HT vs LT Cable Laying: What Factories Should Know", "text": "HT cables need deeper trenches, careful bending radius, proper jointing kits and testing. LT cables are simpler but still need correct tray loading and glanding. Choose the method based on load, distance and site conditions." },
+    "3": { "title": "Why Compressed Air Pipelines Leak and How to Stop It", "text": "Most air loss happens at joints, valves and old fittings. Good layout, quality fittings, correct slope and a pressure test after installation can cut energy waste noticeably and reduce compressor load." }
+  },
+  "videos": {
+    "play": "Play video: {{title}}",
+    "1": { "title": "Cable laying at a Kolhapur plant" },
+    "2": { "title": "MCC panel installation walkthrough" },
+    "3": { "title": "STP commissioning day" }
+  },
+  "work": {
+    "view": "View photo: {{title}}",
+    "close": "Close",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "count": "{{n}} of {{total}}",
+    "gallery": "Photo viewer",
+    "1": { "title": "PVC Pipeline on Treatment Tank", "text": "Pump, valves and white PVC pipeline fitted on a fabricated treatment tank." },
+    "2": { "title": "Stainless Steel Pipeline with Valves", "text": "Stainless steel pipeline with flanged ball valves connected to the equipment skid." },
+    "3": { "title": "Twin Unit Piping", "text": "Two green units connected with stainless steel headers, flanges and ball valves." },
+    "4": { "title": "Dosing Pumps and Filter Vessels", "text": "Twin pumps on a fabricated tank with PVC piping, next to blue pressure filter vessels." },
+    "5": { "title": "Pump and Valve Assembly", "text": "Close view of a pump on a steel bracket with PVC pipes and red-handle valves." },
+    "6": { "title": "Flocculation Tank with Agitator", "text": "Stainless steel flocculation tank with a geared motor agitator and flexible hose connections." },
+    "7": { "title": "Motor Installation", "text": "Electric motor mounted on a fabricated frame in a plant utility area." },
+    "8": { "title": "Control Panel Wiring", "text": "Neat internal wiring of a control panel with MCBs, overload relays and terminal blocks." },
+    "9": { "title": "Control Panel Installation", "text": "Wall-mounted control panel with push buttons, indicator lamps and emergency stop." },
+    "10": { "title": "Lamella Plate Settler Tank", "text": "Inclined plate pack installed inside a blue-lined settling tank." }
+  },
+  "footer": { "services": "Services", "quickLinks": "Quick links", "rights": "All rights reserved." },
+  "floating": { "call": "Call now", "whatsapp": "WhatsApp", "waText": "Hello, I need an industrial electrical quote." },
+  "form": {
+    "name": "Your name", "namePh": "Full name",
+    "phone": "Phone number", "phonePh": "10-digit mobile",
+    "service": "Service needed",
+    "details": "Project details", "detailsPh": "Location, size of work, timeline",
+    "errName": "Please enter your name.",
+    "errPhone": "Please enter a valid phone number.",
+    "thanks": "Thank you!",
+    "thanksText": "We received your enquiry and will call you soon.",
+    "another": "Send another enquiry"
+  },
+  "login": {
+    "title": "Admin login", "mobile": "Mobile number", "password": "Password", "button": "Login",
+    "wrong": "Wrong mobile number or password.",
+    "demo": "Demo login. Real authentication will be added with the backend."
+  },
+  "admin": {
+    "panel": "Admin panel", "viewSite": "View website", "more": "More", "logout": "Log out",
+    "menu": { "dashboard": "Dashboard", "enquiries": "Enquiries", "projects": "Projects", "manpower": "Manpower", "payments": "Payments", "quotation": "Quotation", "gallery": "Gallery", "site": "Website content" },
+    "dashboard": {
+      "running": "Running projects", "newEnq": "New enquiries", "pending": "Pending payments",
+      "present": "Workers present today", "latest": "Latest enquiries", "progress": "Project progress"
+    },
+    "enquiries": { "help": "Quote form submissions appear here. Change the status as you follow up.", "statusFor": "Status for {{name}}" },
+    "projects": { "complete": "{{n}}% complete", "statusFor": "Status for {{name}}" },
+    "manpower": { "title": "Manpower & attendance", "help": "Present today: {{present}} of {{total}}. Tap a worker to mark present or absent." },
+    "payments": {
+      "billed": "Total billed", "received": "Received", "pending": "Pending", "byClient": "By client",
+      "line": "Total {{total}} · Received {{received}}", "due": "Due {{amount}}", "paid": "Paid"
+    },
+    "quotation": {
+      "client": "Client name", "clientPh": "Company or person", "desc": "Description", "qty": "Quantity", "rate": "Rate",
+      "remove": "Remove item", "add": "Add item", "subtotal": "Subtotal", "gst": "GST 18%", "total": "Total",
+      "sendWa": "Send on WhatsApp", "print": "Print / Save PDF",
+      "msgTitle": "Quotation - {{company}}", "clientLine": "Client: {{name}}", "item": "Item"
+    },
+    "gallery": {
+      "help": "Upload site photos from your phone. Photos are resized and saved in this browser (demo).",
+      "upload": "Upload photos", "removeImg": "Remove {{name}}"
+    },
+    "site": {
+      "help": "Change the text, photos, blogs and videos of your website. Choose a section, then a language.",
+      "demoNote": "Demo: changes are saved in this browser only. With the real backend they will show for every visitor.",
+      "storageFull": "Browser storage is full, so the last change is not saved. Remove some photos and try again.",
+      "editLang": "Editing language",
+      "langHint": "If a Hindi or Marathi field is empty, the English text is shown on the website.",
+      "tabs": {
+        "company": "Company",
+        "hero": "Home banner",
+        "services": "Services",
+        "projects": "Projects",
+        "testimonials": "Reviews",
+        "blogs": "Blogs",
+        "videos": "Videos", "work": "Our Work"
+      },
+      "add": "Add new",
+      "empty": "Nothing here yet. Tap “Add new”.",
+      "untitled": "New item",
+      "optional": "optional",
+      "delete": "Delete",
+      "deleteTitle": "Delete this item?",
+      "deleteText": "It will be removed from your website. This cannot be undone.",
+      "deleteYes": "Yes, delete",
+      "reset": "Reset to sample content",
+      "resetTitle": "Reset all content?",
+      "resetText": "All your changes to text, photos, blogs and videos will be removed and the sample content will come back.",
+      "resetYes": "Yes, reset",
+      "resetDone": "Website content was reset to the sample.",
+      "phoneErr": "Enter a valid phone number (at least 10 digits).",
+      "phoneHint": "This number is used for the call button, the WhatsApp button and the footer.",
+      "f": {
+        "companyName": "Company name",
+        "phone": "Phone number",
+        "kicker": "Small heading",
+        "title": "Title",
+        "text": "Text",
+        "icon": "Icon",
+        "name": "Name",
+        "type": "Work type",
+        "year": "Year",
+        "role": "Role",
+        "date": "Date",
+        "read": "Read time (minutes)",
+        "url": "YouTube link",
+        "length": "Video length (optional)",
+        "img": "Photo"
+      },
+      "icons": {
+        "bolt": "Electrical",
+        "cable": "Cable",
+        "panel": "Panel",
+        "pipe": "Pipe",
+        "air": "Air",
+        "drop": "Water",
+        "wrench": "Tools"
+      },
+      "photo": {
+        "upload": "Upload photo",
+        "change": "Change photo",
+        "remove": "Remove",
+        "link": "Photo link",
+        "linkPh": "Or paste a photo link (https://...)",
+        "apply": "Use link",
+        "processing": "Please wait…",
+        "errType": "Please choose an image file.",
+        "errSize": "This file is too big. Maximum {{mb}} MB.",
+        "errUrl": "Enter a full link that starts with https://",
+        "errLoad": "This image could not be opened. Try another photo or link."
+      },
+      "video": {
+        "valid": "YouTube link is valid",
+        "invalid": "This is not a valid YouTube video link.",
+        "help": "Upload the video on YouTube, then paste its link here."
+      }
+    }
+  },
+  "status": {
+    "New": "New", "Called": "Called", "Quote Sent": "Quote Sent", "Won": "Won", "Lost": "Lost",
+    "Pending": "Pending", "Running": "Running", "Completed": "Completed",
+    "Present": "Present", "Absent": "Absent"
+  },
+  "company": { "name": "Yashika Electrical Work" },
+  "meta": { "title": "Yashika Electrical Work | Industrial Contractor Maharashtra", "description": "Yashika Electrical Work - Industrial electrical, cable laying, panel installation, pipeline fabrication, air pipeline and STP installation across Maharashtra." },
+  "photo": { "sample": "Sample photo" },
+  "roles": { "Electrician": "Electrician", "Cable Helper": "Cable Helper", "Welder": "Welder", "Fitter": "Fitter", "Supervisor": "Supervisor", "Helper": "Helper" },
+  "works": { "Cable Laying": "Cable Laying", "Pipeline Fabrication": "Pipeline Fabrication", "Air Pipeline": "Air Pipeline", "STP Installation": "STP Installation" },
+  "auth": {"loggingIn": "Logging in…", "loginSuccess": "Login successful", "openingDashboard": "Opening your dashboard…", "loggingOut": "Logging out…", "logoutSuccess": "Logged out successfully", "openingLogin": "Opening login page…", "confirmTitle": "Log out?", "confirmText": "Are you sure you want to log out of the admin panel?", "confirmYes": "Yes, log out", "cancel": "Cancel"}
+}
